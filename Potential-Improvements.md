@@ -1,0 +1,2 @@
+1. Lines displayed on the graph cycle through a set of seven easily-visible colors. Having more than seven lines could lead to confusion as two lines will share the same color, so adding a color picker for each line to allow the user to customize the colors of line could be useful.
+2. The selected point on the graph is not visible distinguishable from other points on the curve, so it could be useful to display this point differently using a Pulsator on glimpse.
