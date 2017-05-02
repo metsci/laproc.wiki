@@ -1,3 +1,5 @@
+![Image of Core Classes and Interfaces](https://github.com/metsci/laproc/blob/master/docs/CoreModulesDiagram.png)
+
 #### Application:  
 Application is the most basic class responsible for instantiating the program’s features. Upon creation, it populates a “Toolbox”, constructs global data references, and displays the UI.
 
