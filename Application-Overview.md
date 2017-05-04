@@ -1,7 +1,7 @@
 ## Introduction:
-In this wiki page, we highlight the overall design, purpose, and intentions behind the provided default application. To look at the relevant class implementations, see the DefaultToolBox.class (TODO: Add class link in github) which contains all of the default implementations we add to the DefaultToolBox.  
+  In this wiki page, we highlight the overall design, purpose, and intentions behind the provided default application. To look at the relevant class implementations, see the DefaultToolBox.class (TODO: Add class link in github) which contains all of the default implementations we add to the DefaultToolBox.  
 
-	Upon running the default application you can expect a screen such as this:
+Upon running the default application you can expect a screen such as this:
 
 You may notice three primary sections of the application. On the left, we have a number of JPanels grouped into a Glimpse Tile responsible for various CRUD operations and general configurations determining which curves to calculate and display. In the bottom section we have a collection of JPanels grouped into a Glimpse Tile handling analytical information about particular data. In the remaining section, a Glimpse Graph is used to display any calculated curves from the panels on the left. 
 
