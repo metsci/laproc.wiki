@@ -1,5 +1,5 @@
 ## Introduction:
-In this wiki page, we highlight the overall design, purpose, and intentions behind the provided default application. To look at the relevant class implementations, see the [DefaultToolBox.class](https://github.com/metsci/laproc/blob/master/src/main/java/com/metsci/laproc/application/DefaultToolBox.java) which contains all of the default implementations we add to the DefaultToolBox.  
+In this wiki page, we highlight the overall design, purpose, and intentions behind the provided default application. To look at the relevant class implementations, see the [DefaultToolBox.class](https://github.com/metsci/laproc/blob/master/src/main/java/com/metsci/laproc/application/DefaultToolBox.java) which contains all of the default implementations we add to the DefaultToolBox. Additionally, be sure to look over the [Core Classes and Implementations] section of the wiki. 
 
 Upon running the default application you can expect a screen such as this:
 ![Image of initial screen](https://cloud.githubusercontent.com/assets/9118564/25716094/e200359e-30cb-11e7-8749-7ed3b3457d42.png)
