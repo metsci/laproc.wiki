@@ -16,22 +16,22 @@ A Tool constructs a Glimpse View. Any displayable panel in the application shoul
 #### [Observers](https://github.com/metsci/laproc/blob/master/src/main/java/com/metsci/laproc/utils/IObserver.java) and [Observables](https://github.com/metsci/laproc/blob/master/src/main/java/com/metsci/laproc/utils/Observable.java):  
 Applications use the observer pattern to automatically update the displayed graph when the underlying data updates. Specifically, tools observe data references, which in turn may observe each other. An observer begins observing an Observable with the addObserver() function. Whenever an update occurs, the notifyObservers() function is called on the Observable, which calls update() on the observer. Example Observers: [GraphableDataPanel](https://github.com/metsci/laproc/blob/master/src/main/java/com/metsci/laproc/tools/GraphableDataPanel.java), [GraphPanel](https://github.com/metsci/laproc/blob/master/src/main/java/com/metsci/laproc/tools/GraphPanel.java), [EvaluationSetPanel](https://github.com/metsci/laproc/blob/master/src/main/java/com/metsci/laproc/tools/EvaluationSetPanel.java). Example Obervables: [InputDataReferenceImpl](https://github.com/metsci/laproc/blob/master/src/main/java/com/metsci/laproc/datareference/InputDataReferenceImpl.java), [OutputDataReferenceImpl](https://github.com/metsci/laproc/blob/master/src/main/java/com/metsci/laproc/datareference/OutputDataReferenceImpl.java).
 	
-#### Data Reference (InputDataReference, OutputDataReference, and GraphReference):  
+#### [Data Reference](https://github.com/metsci/laproc/tree/master/src/main/java/com/metsci/laproc/datareference) ([InputDataReference](https://github.com/metsci/laproc/blob/master/src/main/java/com/metsci/laproc/datareference/InputDataReference.java), [OutputDataReference](https://github.com/metsci/laproc/blob/master/src/main/java/com/metsci/laproc/datareference/OutputDataReference.java), and [GraphReference](https://github.com/metsci/laproc/blob/master/src/main/java/com/metsci/laproc/datareference/GraphReference.java)):  
 A data reference is a class that holds data for the application. It is an Observable so that any parts of the application that use the data can be updated whenever its data changes. 
 
-#### TagHeader:  
+#### [TagHeader](https://github.com/metsci/laproc/blob/master/src/main/java/com/metsci/laproc/data/TagHeader.java):  
 TagHeader is a single set of identifiers (tags) for the data points in the application. For example, a tag header could be the fold used for the classifier and the tags in the header could be fold1, fold2, and fold3. Each data point should have single tag from each tag header.
 
-#### ClassifierDataSet:  
+#### [ClassifierDataSet](https://github.com/metsci/laproc/blob/master/src/main/java/com/metsci/laproc/data/ClassifierDataSet.java):  
 ClassifierDataSet is a set of DataPoints that have been classified. It contains the name of the set of point as well as the tags associated with the points in its set.
 
-#### DataPoint:  
-DataPoint is a single point of data that is input into the application. It should at minimum have a truth value and a set of one or more classifier scores associated with that value. They should be stored in ClassifierDataSets according to their associated tags.
+#### [DataPoint](https://github.com/metsci/laproc/blob/master/src/main/java/com/metsci/laproc/data/ClassifierDataSet.java_:  
+DataPoint is a single point of data that is input into the application. It should at minimum have a truth value and a set of one or more classifier scores associated with that value. They should be stored in ClassifierDataSets according to their associated tags. [Example DataPoint](https://github.com/metsci/laproc/blob/master/src/main/java/com/metsci/laproc/data/DataPointImpl.java)
 
-#### GraphPoint:  
-GraphPoint is  a single point of graphable data. It should at minimum have an X and Y value, as well as a map containing further analytics associated with that point.
+#### [GraphPoint](https://github.com/metsci/laproc/blob/master/src/main/java/com/metsci/laproc/plotting/GraphPoint.java):  
+GraphPoint is  a single point of graphable data. It should at minimum have an X and Y value, as well as a map containing further analytics associated with that point. [Example GraphPoint](https://github.com/metsci/laproc/blob/master/src/main/java/com/metsci/laproc/plotting/BasicGraphPoint.java)
 
-#### Axis:  
+#### [Axis](https://github.com/metsci/laproc/blob/master/src/main/java/com/metsci/laproc/plotting/Axis.java):  
 An Axis is responsible for determining the range over which data is displayed on a graph, the label to display on the axis, and the unit, if applicable. 
 
 #### GraphableData:  
