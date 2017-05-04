@@ -6,8 +6,9 @@ Application is the most basic class responsible for instantiating the program’
 #### [IAction](https://github.com/metsci/laproc/blob/master/src/main/java/com/metsci/laproc/utils/IAction.java)/[IActionReceiver](https://github.com/metsci/laproc/blob/master/src/main/java/com/metsci/laproc/utils/IActionReceiver.java):  
 In the default implementation, user interaction is accomplished via the command pattern using Actions and, optionally, ActionReceivers. The doAction() method executes the action. It is useful to assign IActions to UI components to diminish coupling and reduce the need for passing in external references.
 
-#### ToolBox:  
-ToolBox constructs all Tools used by the application, and is responsible for passing in the appropriate data references. 
+#### [ToolBox](https://github.com/metsci/laproc/blob/master/src/main/java/com/metsci/laproc/application/ToolBox.java):  
+ToolBox constructs all Tools used by the application, and is responsible for passing in the appropriate data references.
+Example: [DefaultToolBox](https://github.com/metsci/laproc/blob/master/src/main/java/com/metsci/laproc/application/DefaultToolBox.java)
 
 #### Tools:  
 A Tool constructs a Glimpse View. Any displayable panel in the application should extend the ITool interface. Non-default functionality can be accomplished by overriding the default toolbox and adding customized tools. 
