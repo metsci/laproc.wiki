@@ -32,16 +32,16 @@ DataPoint is a single point of data that is input into the application. It shoul
 GraphPoint is  a single point of graphable data. It should at minimum have an X and Y value, as well as a map containing further analytics associated with that point. [Example GraphPoint](https://github.com/metsci/laproc/blob/master/src/main/java/com/metsci/laproc/plotting/BasicGraphPoint.java)
 
 #### [Axis](https://github.com/metsci/laproc/blob/master/src/main/java/com/metsci/laproc/plotting/Axis.java):  
-An Axis is responsible for determining the range over which data is displayed on a graph, the label to display on the axis, and the unit, if applicable. 
+An Axis is responsible for determining the range over which data is displayed on a graph, the label to display on the axis, and the unit, if applicable. [Example Axis](https://github.com/metsci/laproc/blob/master/src/main/java/com/metsci/laproc/plotting/BasicAxis.java)
 
-#### GraphableData:  
-GraphableData is a set of GraphPoints that can be plotted on a graph. It outputs the X and Y values of the points in its set, the bounds of these values, as well as other necessary information for plotting the points.
+#### [GraphableData](https://github.com/metsci/laproc/blob/master/src/main/java/com/metsci/laproc/plotting/GraphableData.java):  
+GraphableData is a set of GraphPoints that can be plotted on a graph. It outputs the X and Y values of the points in its set, the bounds of these values, as well as other necessary information for plotting the points. [Example GraphableData](https://github.com/metsci/laproc/blob/master/src/main/java/com/metsci/laproc/plotting/BasicGraphableData.java)
 
-#### GraphableFunction:  
-Any implementation of GraphableFunction, given some input, must produce GraphableData. For example, given a ClassifierDataSet as input, the ROCCurveFunction plots the False Positive Rate against the True Positive Rate. A CompositeFunction is a GraphableFunction takes GraphableData as input. 
+#### [GraphableFunction](https://github.com/metsci/laproc/blob/master/src/main/java/com/metsci/laproc/plotting/GraphableFunction.java):  
+Any implementation of GraphableFunction, given some input, must produce GraphableData. For example, given a ClassifierDataSet as input, the ROCCurveFunction plots the False Positive Rate against the True Positive Rate. A CompositeFunction is a GraphableFunction takes GraphableData as input. Example GraphableFunctions: [Composite Function](https://github.com/metsci/laproc/blob/master/src/main/java/com/metsci/laproc/plotting/CompositeFunction.java), [ROCCurveFunction](https://github.com/metsci/laproc/blob/master/src/main/java/com/metsci/laproc/plotting/ROCCurveFunction.java).
 
-#### ClassifierSetPoint:  
+#### [ClassifierSetPoint](https://github.com/metsci/laproc/blob/master/src/main/java/com/metsci/laproc/pointmetrics/ClassifierSetPoint.java):  
 This is used specifically by the ROCCurveFunction. A ClassifierSetPoint stores the number of true positives, true negatives, false positives, and false negatives at a given threshold. 
 
-#### ParametricFunction:  
-A ParametricFunction, given some input, outputs a double. For example, given a ClassifierSetPoint as input, the FalsePositiveRate function outputs a double representing the false positive rate at that point’s threshold. 
+#### [ParametricFunction](https://github.com/metsci/laproc/blob/master/src/main/java/com/metsci/laproc/pointmetrics/ParametricFunction.java):  
+A ParametricFunction, given some input, outputs a double. For example, given a ClassifierSetPoint as input, the FalsePositiveRate function outputs a double representing the false positive rate at that point’s threshold. [Example ParametricFunction](https://github.com/metsci/laproc/blob/master/src/main/java/com/metsci/laproc/pointmetrics/Metric.java)
