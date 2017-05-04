@@ -2,6 +2,7 @@
 In this wiki page, we highlight the overall design, purpose, and intentions behind the provided default application. To look at the relevant class implementations, see the [DefaultToolBox.class](https://github.com/metsci/laproc/blob/master/src/main/java/com/metsci/laproc/application/DefaultToolBox.java) which contains all of the default implementations we add to the DefaultToolBox.  
 
 Upon running the default application you can expect a screen such as this:
+![Image of initial screen](https://cloud.githubusercontent.com/assets/9118564/25716094/e200359e-30cb-11e7-8749-7ed3b3457d42.png)
 
 You may notice three primary sections of the application. On the left, we have a number of JPanels grouped into a Glimpse Tile responsible for various CRUD operations and general configurations determining which curves to calculate and display. In the bottom section we have a collection of JPanels grouped into a Glimpse Tile handling analytical information about particular data. In the remaining section, a Glimpse Graph is used to display any calculated curves from the panels on the left. 
 
