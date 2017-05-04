@@ -4,17 +4,17 @@
 Application is the most basic class responsible for instantiating the program’s features. Upon creation, it populates a “Toolbox”, constructs global data references, and displays the UI.
 
 #### [IAction](https://github.com/metsci/laproc/blob/master/src/main/java/com/metsci/laproc/utils/IAction.java)/[IActionReceiver](https://github.com/metsci/laproc/blob/master/src/main/java/com/metsci/laproc/utils/IActionReceiver.java):  
-In the default implementation, user interaction is accomplished via the command pattern using Actions and, optionally, ActionReceivers. The doAction() method executes the action. It is useful to assign IActions to UI components to diminish coupling and reduce the need for passing in external references.
+In the default implementation, user interaction is accomplished via the command pattern using Actions and, optionally, ActionReceivers. The doAction() method executes the action. It is useful to assign IActions to UI components to diminish coupling and reduce the need for passing in external references. [Example IActions](https://github.com/metsci/laproc/tree/master/src/main/java/com/metsci/laproc/action)
 
 #### [ToolBox](https://github.com/metsci/laproc/blob/master/src/main/java/com/metsci/laproc/application/ToolBox.java):  
 ToolBox constructs all Tools used by the application, and is responsible for passing in the appropriate data references.
 Example: [DefaultToolBox](https://github.com/metsci/laproc/blob/master/src/main/java/com/metsci/laproc/application/DefaultToolBox.java)
 
-#### Tools:  
-A Tool constructs a Glimpse View. Any displayable panel in the application should extend the ITool interface. Non-default functionality can be accomplished by overriding the default toolbox and adding customized tools. 
+#### [Tools](https://github.com/metsci/laproc/blob/master/src/main/java/com/metsci/laproc/tools/ITool.java):  
+A Tool constructs a Glimpse View. Any displayable panel in the application should extend the ITool interface. Non-default functionality can be accomplished by overriding the default toolbox and adding customized tools. [Example Tools](https://github.com/metsci/laproc/tree/master/src/main/java/com/metsci/laproc/tools)
 
-#### Observers and Observables:  
-Applications use the observer pattern to automatically update the displayed graph when the underlying data updates. Specifically, tools observe data references, which in turn may observe each other. An observer begins observing an Observable with the addObserver() function. Whenever an update occurs, the notifyObservers() function is called on the Observable, which calls update() on the observer. 
+#### [Observers](https://github.com/metsci/laproc/blob/master/src/main/java/com/metsci/laproc/utils/IObserver.java) and [Observables](https://github.com/metsci/laproc/blob/master/src/main/java/com/metsci/laproc/utils/Observable.java):  
+Applications use the observer pattern to automatically update the displayed graph when the underlying data updates. Specifically, tools observe data references, which in turn may observe each other. An observer begins observing an Observable with the addObserver() function. Whenever an update occurs, the notifyObservers() function is called on the Observable, which calls update() on the observer. Example Observers: [GraphableDataPanel](https://github.com/metsci/laproc/blob/master/src/main/java/com/metsci/laproc/tools/GraphableDataPanel.java), [GraphPanel](https://github.com/metsci/laproc/blob/master/src/main/java/com/metsci/laproc/tools/GraphPanel.java), [EvaluationSetPanel](https://github.com/metsci/laproc/blob/master/src/main/java/com/metsci/laproc/tools/EvaluationSetPanel.java). Example Obervables: [InputDataReferenceImpl](https://github.com/metsci/laproc/blob/master/src/main/java/com/metsci/laproc/datareference/InputDataReferenceImpl.java), [OutputDataReferenceImpl](https://github.com/metsci/laproc/blob/master/src/main/java/com/metsci/laproc/datareference/OutputDataReferenceImpl.java).
 	
 #### Data Reference (InputDataReference, OutputDataReference, and GraphReference):  
 A data reference is a class that holds data for the application. It is an Observable so that any parts of the application that use the data can be updated whenever its data changes. 
