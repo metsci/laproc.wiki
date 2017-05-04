@@ -25,7 +25,7 @@ TagHeader is a single set of identifiers (tags) for the data points in the appli
 #### [ClassifierDataSet](https://github.com/metsci/laproc/blob/master/src/main/java/com/metsci/laproc/data/ClassifierDataSet.java):  
 ClassifierDataSet is a set of DataPoints that have been classified. It contains the name of the set of point as well as the tags associated with the points in its set.
 
-#### [DataPoint](https://github.com/metsci/laproc/blob/master/src/main/java/com/metsci/laproc/data/ClassifierDataSet.java_:  
+#### [DataPoint](https://github.com/metsci/laproc/blob/master/src/main/java/com/metsci/laproc/data/ClassifierDataSet.java):  
 DataPoint is a single point of data that is input into the application. It should at minimum have a truth value and a set of one or more classifier scores associated with that value. They should be stored in ClassifierDataSets according to their associated tags. [Example DataPoint](https://github.com/metsci/laproc/blob/master/src/main/java/com/metsci/laproc/data/DataPointImpl.java)
 
 #### [GraphPoint](https://github.com/metsci/laproc/blob/master/src/main/java/com/metsci/laproc/plotting/GraphPoint.java):  
