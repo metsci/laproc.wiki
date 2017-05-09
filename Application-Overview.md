@@ -22,8 +22,6 @@ The Data Set Panel contains a list of all data sets created by the Data Sheet Pa
 ### Options Panel:
 The Options Panel provides the ability to modify particular settings on the Graph. The X-Axis and Y-Axis drop-down menus allow users to change the particular axes of the graph. The Vertical Average and Variance checkboxes will add additional visual representations to the graph, the first computing the vertical average of all displayed data sets, and the second displaying the variance between them. Lastly, the Export Graph File Path and Export Graph buttons allow users to store the graph visuals as a .png file and persist it to the local file system.
 
-TODO: Add component on LAF after that is merged in.
-
 ## Analytics Tile:
 ### Confusion Matrices and Point Info Panels:
 When selecting a particular set of points by clicking along the x-axis, various data at the point level is displayed in their respective panels. When multiple curves are displayed, the confusion matrices and point info values will be displayed in a horizontally expanding list, labeled by the data set’s name.
